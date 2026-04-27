@@ -1,0 +1,7 @@
+true_label,predicted_label,count
+card_arrival,card_delivery_estimate,2
+request_refund,cancel_transfer,2
+card_arrival,lost_or_stolen_card,1
+card_not_working,declined_card_payment,1
+cash_withdrawal_not_recognised,compromised_card,1
+declined_card_payment,declined_cash_withdrawal,1

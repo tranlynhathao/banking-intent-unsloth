@@ -1,0 +1,16 @@
+true_label,card_arrival,card_delivery_estimate,card_not_working,cash_withdrawal_charge,cash_withdrawal_not_recognised,change_pin,compromised_card,contactless_not_working,declined_card_payment,declined_cash_withdrawal,lost_or_stolen_card,beneficiary_not_allowed,cancel_transfer,pending_transfer,request_refund
+card_arrival,9,2,0,0,0,0,0,0,0,0,1,0,0,0,0
+card_delivery_estimate,0,12,0,0,0,0,0,0,0,0,0,0,0,0,0
+card_not_working,0,0,11,0,0,0,0,0,1,0,0,0,0,0,0
+cash_withdrawal_charge,0,0,0,12,0,0,0,0,0,0,0,0,0,0,0
+cash_withdrawal_not_recognised,0,0,0,0,11,0,1,0,0,0,0,0,0,0,0
+change_pin,0,0,0,0,0,12,0,0,0,0,0,0,0,0,0
+compromised_card,0,0,0,0,0,0,12,0,0,0,0,0,0,0,0
+contactless_not_working,0,0,0,0,0,0,0,12,0,0,0,0,0,0,0
+declined_card_payment,0,0,0,0,0,0,0,0,11,1,0,0,0,0,0
+declined_cash_withdrawal,0,0,0,0,0,0,0,0,0,12,0,0,0,0,0
+lost_or_stolen_card,0,0,0,0,0,0,0,0,0,0,12,0,0,0,0
+beneficiary_not_allowed,0,0,0,0,0,0,0,0,0,0,0,12,0,0,0
+cancel_transfer,0,0,0,0,0,0,0,0,0,0,0,0,12,0,0
+pending_transfer,0,0,0,0,0,0,0,0,0,0,0,0,0,12,0
+request_refund,0,0,0,0,0,0,0,0,0,0,0,0,2,0,10

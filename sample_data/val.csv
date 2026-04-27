@@ -1,0 +1,168 @@
+text,label,label_id
+I think someone stole my card because I can't find it.,lost_or_stolen_card,10
+I'm confused ass to why my contactless is not working.,contactless_not_working,7
+My ATM withdrawal was declined.,declined_cash_withdrawal,9
+What to do if my card has been used without my permission?,compromised_card,6
+My card doesn't work. I can't get cash out at an ATM,declined_cash_withdrawal,9
+Have you sent out my card yet?,card_arrival,0
+What do I do if my card was stolen.,lost_or_stolen_card,10
+"When I withdrew my money, why was there an extra charge?",cash_withdrawal_charge,3
+Please tell me how you can stop unauthorized payments from being made on my card since on this bill I see that this has happened. There are transactions that I never made from a place I've never been to.,compromised_card,6
+there is money in my account that i didnt put there,cash_withdrawal_not_recognised,4
+"This is frustrating, I'm at work and my transfers are not going through. I keep getting an error message, I do not have time for this.",beneficiary_not_allowed,11
+"I needed to make a payment on my account, but I typed in the incorrect number. The app won't allow me to cancel this transaction. I need it cancelled ASAP!!",cancel_transfer,12
+How do I fix my card if it is broken?,card_not_working,2
+Is my new bank card on the way and is there a way to track it?,card_arrival,0
+"Is my card working? It's the first time I tried using it I tried to get money out of an ATM, but got nothing.",declined_cash_withdrawal,9
+What should I do if I think there are unauthorized transactions?,compromised_card,6
+Why am I being charged certain fees? I noticed a fee after I withdrew some money for groceries earlier today.,cash_withdrawal_charge,3
+I was the victim of someone stealing my wallet. My card is being used and it isn't me. What should I do?,cash_withdrawal_not_recognised,4
+"Hi, I sent a payment to the wrong account number - can you cancel it as soon as possible?",cancel_transfer,12
+I believe that my card has been stolen!,lost_or_stolen_card,10
+What should I do if I can't use my card?,card_not_working,2
+My payment shows that it is pending will I be charged more money?,pending_transfer,13
+Why would you decline my card?,declined_card_payment,8
+My account did not allow the transfer.,beneficiary_not_allowed,11
+"I just took some cash out of a cash machine in Heathrow airport because I wanted to buy some new sunglasses for my holiday but you've added a fee to the withdrawal, what is this?",cash_withdrawal_charge,3
+Is there a tracking number for the card?,card_arrival,0
+Is my transfer pending?,pending_transfer,13
+Please help revert my transaction from this morning.,cancel_transfer,12
+how much to get my card in 2 days?,card_delivery_estimate,1
+The terminal I paid at wouldn't take my card. Is something wrong?,contactless_not_working,7
+"Can you check about unauthorized use of my card, I think someone is using mine without my knowledge?",compromised_card,6
+Can I track the card that was just sent to me?,card_arrival,0
+How can I periodically check the delivery of the card you sent?,card_arrival,0
+It's not letting me transfer money to my beneficiery.,beneficiary_not_allowed,11
+I am having trouble withdrawing cash.,declined_cash_withdrawal,9
+I have made several unsuccessful attempts to make a transfer. I'm getting frustrated at getting error messages and it not going through.,beneficiary_not_allowed,11
+I would like to retract my purchase.,request_refund,14
+"To deliver to the US, how long will it take?",card_delivery_estimate,1
+"Hello, I went ahead and checked my account details to be sure, and they are definitely correct. I've had a transfer pending for a while, and I can't understand why it hasn't gone through yet.",pending_transfer,13
+Why am I being declined?,declined_card_payment,8
+Why won't you let me name X as a beneficiary?,beneficiary_not_allowed,11
+How do I get my card to work?,card_not_working,2
+"So, my transfer is showing as pending, when will it actually go through?",pending_transfer,13
+I tried transferring to an account but it didn't go through. What happened?,beneficiary_not_allowed,11
+I have not received an item i ordered yet so i want to cancel it and get a refund. Can you please guide me on how to go about it?,request_refund,14
+I keep trying to use my card to buy some things and you keep declining it. Why? I've tried multiple times to make it go through but it won't.,declined_card_payment,8
+How can I tell if someone else is using my card?,compromised_card,6
+What's the tracking on the card you sent?,card_arrival,0
+How come my card doesn't work anymore?,card_not_working,2
+My transfer is stuck pending? How do we fix it to it goes through?,pending_transfer,13
+"There are incorrect charges on my account, there was a WD that was made by someone else. I still have my card though.",cash_withdrawal_not_recognised,4
+Where is the tracking number for the card?,card_arrival,0
+Is it possible to change my pin if i am out of the country?,change_pin,5
+Can i choose a specific delivery date?,card_delivery_estimate,1
+why wouldnt the atm give me money,declined_cash_withdrawal,9
+I submitted a transaction but it was for the incorrect account.,cancel_transfer,12
+I need my card ASAP!,card_delivery_estimate,1
+Can someone explain why I'm getting a message on my screen saying my transfer isn't possible? I've done several in the past and haven't had a single problem until now. What's going on?,beneficiary_not_allowed,11
+Which countries can I change my PIN in?,change_pin,5
+What do I do if my card is stolen?,lost_or_stolen_card,10
+My physical card is not working,card_not_working,2
+Help me change my PIN.,change_pin,5
+Why have I been charged a fee for cash withdrawal?,cash_withdrawal_charge,3
+Why is my ATM cash withdrawal not working?,declined_cash_withdrawal,9
+I made a transfer into my account and now I need to cancel it,cancel_transfer,12
+I think my card is broke?,card_not_working,2
+Reason for my card to decline,declined_card_payment,8
+I believe that someone is using my card without my knowledge!,compromised_card,6
+Why did they take more money out then I withdrawed?,cash_withdrawal_charge,3
+"I had a problem with my card payment, can you help?",declined_card_payment,8
+I just realized I made the wrong transaction yesterday. Would you please make it correct?I need it by tomorrow Please.,cancel_transfer,12
+I have an incorrect charge and would like a refund.,request_refund,14
+A shop I go to didn't let me pay.,declined_card_payment,8
+What do I do if I believe to be a victim of credit card fraud?,compromised_card,6
+"If I ordered my new card last week, how much longer should I wait to receive it?",card_arrival,0
+I bought something that I need a refund for.,request_refund,14
+Do I need to go to a physical bank to change my PIN?,change_pin,5
+"Hey I double checked that I have the correct account details already, they're right for sure. Transfer is still pending since forever. It's not that difficult to transfer money to another country in 2018 is it?",pending_transfer,13
+My card won't let me withdraw money.,declined_cash_withdrawal,9
+Can I get my card fast tracked?,card_delivery_estimate,1
+My card isn't here yet.,card_arrival,0
+Can I change my pin number at a cash machine?,change_pin,5
+I have a transfer that is pending.,pending_transfer,13
+There is a cash withdrawal in my account that isn't mine.,cash_withdrawal_not_recognised,4
+Do I need to go to an office to change my pin?,change_pin,5
+A transfer is pending.,pending_transfer,13
+do you offer refunds? i would like to return purchase.,request_refund,14
+What is going on with it saying my card payment was declined?,declined_card_payment,8
+What do I do if I detect fraudulent use on my car?,compromised_card,6
+There is a cash withdrawl I don't remember.,cash_withdrawal_not_recognised,4
+How long until my card will get here?,card_delivery_estimate,1
+I want to change my PIN - do I need to be in a bank?,change_pin,5
+is a transfer to a beneficiary allowed?,beneficiary_not_allowed,11
+Why won't my card work.,card_not_working,2
+The wait for this transfer seems to be taking a very long time. It is very important that it goes through quickly. Can you please tell me how long it may take?,pending_transfer,13
+When will my new card arrive?,card_arrival,0
+Do I have to go to an actual bank to change my PIN?,change_pin,5
+My actual card isn't functioning.,card_not_working,2
+There is a withdrawal in my account I didn't make.,cash_withdrawal_not_recognised,4
+Help! My card is stolen.,lost_or_stolen_card,10
+Why is there a fee for cash withdrawal?,cash_withdrawal_charge,3
+I used an ATM and wanted to know why I was charged an extra fee.,cash_withdrawal_charge,3
+Someone besides me might be using my card.,compromised_card,6
+Why couldn't I get cash from an ATM?,declined_cash_withdrawal,9
+Can I request a refund,request_refund,14
+"I don't know what's wrong with my card, but it has not worked at multiple places today.",card_not_working,2
+How can I get my card to work?,card_not_working,2
+The wrong account was used during a transaction.,cancel_transfer,12
+For some reason my card payment hasn't worked. what can I do to look into that?,declined_card_payment,8
+I want to cancel a purchase,request_refund,14
+When I got cash I was charged an extra fee! Explain!,cash_withdrawal_charge,3
+I am having problems with my contactless.,contactless_not_working,7
+What is the delivery time for US?,card_delivery_estimate,1
+My wallet was just stolen and I see my account already has a withdrawal. Can you please help me.,cash_withdrawal_not_recognised,4
+Why cant I send money to a beneficiary?,beneficiary_not_allowed,11
+How can I fix my card if the contactless function didn't work this morning?,contactless_not_working,7
+I tried to withdraw cash from your ATM but my transaction was cancelled.,declined_cash_withdrawal,9
+How do I receive a refund for my item?,request_refund,14
+When will my transfer move out of pending stage?,pending_transfer,13
+Please help. The card won't work.,card_not_working,2
+Why did I get charged for a withdrawal?,cash_withdrawal_charge,3
+"Yesterday, I made an incorrect payment to the wrong account for my rent payment. I need this addressed as soon as possible and the funds transferred to the correct account by no later than tomorrow.",cancel_transfer,12
+Can I cancel a transfer I made,cancel_transfer,12
+When can I expect delivery?,card_delivery_estimate,1
+"When I went to get cash, it was declined!",declined_cash_withdrawal,9
+Why will my transfer not go through?! Keep getting an error message.,beneficiary_not_allowed,11
+"Transfers may show up as pending for up to one business day while they are processed, and then they'll depart for the beneficiary accounts. Please confirm that you have correctly entered your account details. SEPA transfers typically take up to two working days, while SWIFT transfers can take up to five working days.",pending_transfer,13
+What's the phone number to freeze a card?,lost_or_stolen_card,10
+I ordered my card and it isn't here yet. I need it ASAP. When can I expect to get it?,card_delivery_estimate,1
+My card must have used my card as there are some transactions that I haven't done myself..,compromised_card,6
+THere is some cash that is showing up on my app.,cash_withdrawal_not_recognised,4
+Make me understand why I am charged an extra fee when I use the ATM.,cash_withdrawal_charge,3
+My app shows cash I didn't get.,cash_withdrawal_not_recognised,4
+Can I pay more to get it deliver quicker?,card_delivery_estimate,1
+"Hello, I recently ordered an item and I need help with cancelling and processing a refund as soon as possible. It's very important that I get my refund quickly.",request_refund,14
+"I'm not sure why my payment has been declined? Please tell me why, I thought it was all good.",declined_card_payment,8
+"Hey I want to get a refund on something I bought, but not sure how to go about it. Can you please just cancel the payment, I have not received the item yet.",request_refund,14
+I have a question about fee for cash withdraw.,cash_withdrawal_charge,3
+"I was out today looking forward to paying with my brand new card, turns out the payment just kept getting declined. This is pretty sad, what's going on?",declined_card_payment,8
+"the product is not working, can I get a refund?",request_refund,14
+Is it possible to change my PIN?,change_pin,5
+Is there any way for you to find my card?,lost_or_stolen_card,10
+My card doesn't seem to work anymore,card_not_working,2
+I believe i was charged for making a withdrawal after i went grocery shopping. Are you guys charging for this now?,cash_withdrawal_charge,3
+Why didn't my transfer to a beneficiary happen?,beneficiary_not_allowed,11
+Why is my beneficiary being denies?,beneficiary_not_allowed,11
+Am I able to change my PIN at certain cash machines?,change_pin,5
+Can I stop a transaction?,cancel_transfer,12
+I believe my card has been compromised as there's a cash withdrawal I don't recognize.,cash_withdrawal_not_recognised,4
+"If I bought something I didn't like, can I get a refund?",request_refund,14
+Is it possible to track the card you sent me?,card_arrival,0
+Help! The app says I took out cash but I didn't!,cash_withdrawal_not_recognised,4
+My identity has been stolen. I still have my physical card but there are charges I didn't make on my account. How do I cancel this card or dispute the charges?,cash_withdrawal_not_recognised,4
+why couldn't I use my card at a store?,declined_card_payment,8
+My card payment has failed.,declined_card_payment,8
+Do I have a say when it's delivered?,card_delivery_estimate,1
+"As I double checked that I have the correct account details that i submitted , they're right for sure. Transfer is still pending so far.",pending_transfer,13
+When can I expect my new card to get here?,card_delivery_estimate,1
+I need to cancel my recent transfer. I made a mistake. Please help quickly before the transfer goes through.,cancel_transfer,12
+Set a new PIN please.,change_pin,5
+I just realised I made the wrong payment yesterday. Can you please change it to the right account? It's my rent payment and really really needs to be in the right account by tomorrow,cancel_transfer,12
+My card has gone missing.,lost_or_stolen_card,10
+Why was I declined when I tried to get my money?,declined_cash_withdrawal,9
+Who can I speak with regarding a lost card?,lost_or_stolen_card,10
+My new card hasn't came in.,card_arrival,0
+Please help me set up a new PIN.,change_pin,5
+"My card has been declined by two separate ATM, and I'm worried something is wrong with my account. Would you please see if my account is okay?",declined_cash_withdrawal,9

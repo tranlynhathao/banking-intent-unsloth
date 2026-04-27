@@ -1,0 +1,15 @@
+# For Colab/Kaggle, install in a fresh GPU runtime. Unsloth may publish
+# platform-specific install commands; if pip resolution fails, follow:
+# https://docs.unsloth.ai/get-started/installing-+-updating
+unsloth
+transformers
+trl
+datasets
+accelerate
+peft
+bitsandbytes
+scikit-learn
+pandas
+numpy
+pyyaml
+torch

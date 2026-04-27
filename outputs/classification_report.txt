@@ -1,0 +1,22 @@
+                                precision    recall  f1-score   support
+
+                  card_arrival       1.00      0.75      0.86        12
+        card_delivery_estimate       0.86      1.00      0.92        12
+              card_not_working       1.00      0.92      0.96        12
+        cash_withdrawal_charge       1.00      1.00      1.00        12
+cash_withdrawal_not_recognised       1.00      0.92      0.96        12
+                    change_pin       1.00      1.00      1.00        12
+              compromised_card       0.92      1.00      0.96        12
+       contactless_not_working       1.00      1.00      1.00        12
+         declined_card_payment       0.92      0.92      0.92        12
+      declined_cash_withdrawal       0.92      1.00      0.96        12
+           lost_or_stolen_card       0.92      1.00      0.96        12
+       beneficiary_not_allowed       1.00      1.00      1.00        12
+               cancel_transfer       0.86      1.00      0.92        12
+              pending_transfer       1.00      1.00      1.00        12
+                request_refund       1.00      0.83      0.91        12
+
+                      accuracy                           0.96       180
+                     macro avg       0.96      0.96      0.95       180
+                  weighted avg       0.96      0.96      0.95       180
+

@@ -1,0 +1,15 @@
+checkpoint_path: outputs/checkpoint
+label_mapping_path: sample_data/label_mapping.json
+output_dir: outputs
+
+# Kept here for reproducibility and to document the base model used for LoRA.
+base_model_name: unsloth/Qwen2.5-1.5B-Instruct-bnb-4bit
+model_name: unsloth/Qwen2.5-1.5B-Instruct-bnb-4bit
+
+max_seq_length: 256
+inference_mode: generate
+max_new_tokens: 8
+do_sample: false
+temperature: 0.0
+load_in_4bit: true
+device: auto

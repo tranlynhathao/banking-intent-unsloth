@@ -1,0 +1,71 @@
+seed: 3407
+random_state: 3407
+
+dataset_name: PolyAI/banking77
+sample_data_dir: sample_data
+output_dir: outputs
+hf_cache_dir: .cache/huggingface
+allow_original_csv_fallback: true
+
+experiment_name: train_3epochs
+
+num_labels: 15
+label_selection_strategy: seeded
+selected_labels:
+  - card_arrival
+  - card_delivery_estimate
+  - card_not_working
+  - cash_withdrawal_charge
+  - cash_withdrawal_not_recognised
+  - change_pin
+  - compromised_card
+  - contactless_not_working
+  - declined_card_payment
+  - declined_cash_withdrawal
+  - lost_or_stolen_card
+  - beneficiary_not_allowed
+  - cancel_transfer
+  - pending_transfer
+  - request_refund
+
+samples_per_label: 80
+train_ratio: 0.8
+val_ratio: 0.1
+test_ratio: 0.1
+
+model_name: unsloth/Qwen2.5-1.5B-Instruct-bnb-4bit
+max_seq_length: 256
+load_in_4bit: true
+
+batch_size: 2
+eval_batch_size: 2
+gradient_accumulation_steps: 4
+learning_rate: 0.0002
+num_train_epochs: 3
+max_steps:
+optimizer: adamw_8bit
+weight_decay: 0.01
+warmup_steps: 10
+logging_steps: 5
+save_steps: 50
+save_strategy: steps
+eval_strategy: steps
+eval_steps: 50
+report_to: none
+packing: false
+dataset_num_proc: 1
+
+lora_r: 16
+lora_alpha: 16
+lora_dropout: 0.0
+lora_bias: none
+use_gradient_checkpointing: unsloth
+use_rslora: false
+target_modules:
+  - q_proj
+  - k_proj
+  - v_proj
+  - o_proj
+  - gate_proj
+  - up_proj
+  - down_proj

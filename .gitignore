@@ -1,0 +1,56 @@
+# Python cache and local environments
+__pycache__/
+*.pyc
+*.pyo
+*.py[cod]
+.python-version
+.env
+.venv/
+venv/
+env/
+
+# Notebook and editor cache
+.ipynb_checkpoints/
+.DS_Store
+.idea/
+.vscode/
+
+# Experiment tracking and logs
+wandb/
+runs/
+logs/
+*.log
+
+# Hugging Face, Unsloth, and dataset caches
+.cache/
+cache/
+hf_cache/
+datasets_cache/
+huggingface_tokenizers_cache/
+unsloth_compiled_cache/
+*.arrow
+
+# Archives and temporary files
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.tmp
+*.temp
+
+# Model checkpoints can be large. Keep evaluation artifacts tracked.
+outputs/*
+!outputs/.gitkeep
+!outputs/eval_results.json
+!outputs/classification_report.txt
+!outputs/predictions.csv
+!outputs/confusion_pairs.csv
+!outputs/confusion_matrix.csv
+outputs/checkpoint/
+outputs/checkpoint-*/
+checkpoints/
+*.ckpt
+*.pt
+*.pth
+*.bin
+*.safetensors
