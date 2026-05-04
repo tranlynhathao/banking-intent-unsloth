@@ -67,10 +67,23 @@ inference.sh
 
 The successful run used Kaggle with T4 x2. P100 may show PyTorch or Unsloth compatibility warnings with recent package versions.
 
+For Kaggle or Colab GPU:
+
 ```bash
 python3 -m pip install -U pip
 python3 -m pip install -r requirements.txt
 ```
+
+For local macOS checks, do not install the full Unsloth requirements into the Homebrew system Python. Create a virtual environment and install the lightweight local requirements instead:
+
+```bash
+python3.12 -m venv .venv
+source .venv/bin/activate
+python -m pip install -U pip
+python -m pip install -r requirements-local.txt
+```
+
+The local setup is enough for syntax checks and preprocessing. Full Unsloth training and checkpoint inference should be run on Kaggle or Colab GPU.
 
 ## Data Preprocessing
 
@@ -171,7 +184,7 @@ class IntentClassification:
 
 ## Video Demo
 
-Video demo link:
+Video demo link: [google drive link](https://drive.google.com/file/d/17F_AXEqNOLj1Y9QhSCq822l_GZXI2YRW/view?usp=sharing)
 
 ## Submission
 
@@ -183,6 +196,6 @@ No separate report is required.
 
 The trained checkpoint is produced by running the training script and saved to `outputs/checkpoint`. Because the checkpoint can be large, it may be excluded from GitHub. The evaluation artifacts are included to show the final run results.
 
-Checkpoint download link: TODO
+Checkpoint download link: [google drive link](https://drive.google.com/file/d/1p3AiwwfJuRb5oN2saUshva1l3kE1auE0/view?usp=sharing)
 
 If the checkpoint is not included in the repository, it can be regenerated with the training command above.
