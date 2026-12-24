@@ -138,11 +138,11 @@ Some intent pairs are close in meaning, so I also saved confusion analysis files
 
 Final Kaggle run result:
 
-- Final test accuracy: 0.9611
-- Correct predictions: 173/180
-- Macro F1: 0.9604
-- Weighted F1: 0.9604
-- Inference mode: `generate`
+- Final test accuracy: 0.9556
+- Correct predictions: 172/180
+- Macro F1: 0.9548
+- Weighted F1: 0.9548
+- Inference mode: `generate` and `label_scoring` give the same result
 
 The model performs well on the selected BANKING77 test subset. Most mistakes were between intent pairs that are close in meaning, such as `card_arrival` vs `card_delivery_estimate` or `request_refund` vs `cancel_transfer`.
 
